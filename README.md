@@ -1,76 +1,50 @@
-# 👋 Hello, I'm Vishnu (WishNew2602)
+# Hi, I'm Vishnu (WishNew2602) 👋
 
-[![GitHub followers](https://img.shields.io/github/followers/WishNew2602?label=Follow&style=social)](https://github.com/WishNew2602)  
+Software Test Engineer focused on building reliable test automation and practical, maintainable quality engineering solutions.
+
+[![GitHub followers](https://img.shields.io/github/followers/WishNew2602?label=Follow&style=social)](https://github.com/WishNew2602)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue)](https://www.linkedin.com/in/vishnu-vardhan-kota-aa709b200/)
 
----
+## About me
 
-## 🎯 About Me
+- Building UI, API, and end-to-end automation frameworks
+- Exploring Playwright, Cucumber/BDD, Selenium, and Serenity
+- Working with TypeScript, Java, JavaScript, Python, and Bash
+- Interested in scalable test architecture, reporting, CI/CD, and AI-assisted applications
+- Open to collaboration on test automation and quality engineering projects
 
-I’m a passionate **SDET / Automation Engineer in the making**, with hands-on experience in  
-- UI automation (Playwright, Selenium)  
-- API testing (RestAssured / TypeScript)  
-- Developing scalable, maintainable test frameworks  
-- Working with Java & TypeScript  
+## Skills
 
-I believe in **quality, maintainability, and continuous improvement**. I enjoy taking complex flows and turning them into stable, reusable test suites.
+| Area | Technologies |
+| --- | --- |
+| Test automation | Playwright, Selenium, Serenity BDD, Cucumber/Gherkin |
+| API automation | REST Assured, REST APIs |
+| Languages | Java, TypeScript, JavaScript, Python, Bash |
+| Frameworks & patterns | Page Object Model, BDD, data-driven testing |
+| Reporting | Allure, custom HTML/JSON reporting, screenshots |
+| Tools & delivery | Git, GitHub Actions, npm, Maven |
 
----
+## Featured projects
 
-## 🛠️ Skills & Technologies
+| Project | Highlights |
+| --- | --- |
+| [PracticeTestAutomation](https://github.com/WishNew2602/PracticeTestAutomation) | A TypeScript Playwright practice suite with Cucumber BDD, Gherkin scenarios, Page Objects, data-driven tests, custom reporting, and Allure support. |
+| [APIAutomation](https://github.com/WishNew2602/APIAutomation) | Practice repository for API automation and REST testing. |
+| [SpicejetBDDSerenity](https://github.com/WishNew2602/SpicejetBDDSerenity) | BDD automation project using Serenity, Selenium, Cucumber, and Java. |
+| [PWExample](https://github.com/WishNew2602/PWExample) | Playwright examples and browser automation experiments. |
+| [RAG](https://github.com/WishNew2602/RAG) | Python-based RAG chatbot project with application and frontend components. |
+| [FindHotKeyBash](https://github.com/WishNew2602/FindHotKeyBash) | Bash utility that searches files for matching text. |
+| [TestProject](https://github.com/WishNew2602/TestProject) | Test automation and Selenium practice project. |
 
-| Area | Tools & Languages |
-|---|---|
-| Automation / UI Testing | Playwright, Selenium WebDriver |
-| API Testing | REST Assured, HTTP client (TS / JS) |
-| Programming | Java, TypeScript / JavaScript |
-| Test Frameworks / Patterns | Page Object Model, BDD (Cucumber / Gherkin), Data-Driven Testing |
-| CI / DevOps | GitHub Actions, CI pipelines, cron scheduling |
-| Reporting & Logging | HTML reports, JSON logs, screenshots on failure |
+## GitHub activity
 
----
+![Vishnu's GitHub stats](https://github-readme-stats.vercel.app/api?username=WishNew2602&show_icons=true&theme=github_dark)
+![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=WishNew2602&layout=compact&theme=github_dark)
 
-## 🚀 Featured Projects
+## Connect
 
-Here are a few of the projects I’m proud of:
+- [LinkedIn](https://www.linkedin.com/in/vishnu-vardhan-kota-aa709b200/)
+- [Instagram](https://www.instagram.com/vishnuvardhanreddy2602/)
+- Email: [vishnu14321432@gmail.com](mailto:vishnu14321432@gmail.com)
 
-| Project | Description |
-|---|---|
-| **SpicejetBDDSerenity** | A BDD automation framework for flight booking using Serenity BDD, Selenium, Cucumber (Java). |
-| **APIAutomation** | API test framework using Java + RestAssured — covers CRUD, schema validation, environment configs. |
-| **TestProject / Selenium Framework** | Core UI automation framework in Java & TestNG, with CI pipelines and reusable utilities. |
-| **Playwright Framework (TypeScript)** | Cross-browser UI tests (Chromium, Firefox, WebKit) using Playwright, page objects & parallel execution. |
-| **FindHotKeyBash** | Bash script to search for “hot in” within files in a directory (utility scripting project). |
-
-> ⚠️ *See individual repo READMEs for setup instructions, architecture, usage, and more details.*
-
----
-
-## 📂 Repository Organization & Contribution
-
-- Each project is contained in its own repo with its own README, architecture layout, and documentation.
-- I welcome feedback, suggestions, and contributions.
-
----
-
-## 📈 GitHub Stats & Highlights
-
-<!-- You can include dynamically generated stats like this -->
-![Vishnu’s GitHub stats](https://github-readme-stats.vercel.app/api?username=WishNew2602&show_icons=true&theme=github_dark)  
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=WishNew2602&layout=compact&theme=github_dark)](https://github.com/WishNew2602)
-
----
-
-## 📫 Let’s Connect!
-
-- 📧 Email: `vishnu14321432@gmail.com`  
-- 📱 Phone: `+91-6304661070`  
-- 🔗 Instagram: https://www.instagram.com/vishnuvardhanreddy2602/ 
-
-I’m open to collaborating on **test development, automation frameworks, open source SDET projects** — feel free to reach out!
-
----
-
-> “I Can Automate Software.”  
-
----
+> I can automate software.
